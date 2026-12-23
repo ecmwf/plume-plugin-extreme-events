@@ -12,6 +12,7 @@ repo = "ecmwf/atlas"
 package = "atlas"
 ref = "develop"
 compiler-inputs = ["cxx-compiler"]
+options = "mpi"
 
 [[deps]]
 repo = "ecmwf/plume"
@@ -31,5 +32,5 @@ runs-on = "ubuntu-latest"
 cxx-compiler = "g++-13"
 c-compiler = "gcc-13"
 fortran-compiler = "gfortran-13"
-container = "eccr.ecmwf.int/public-ci-images/ubuntu24.04-gcc13-gfortran13:latest"
+container = "eccr.ecmwf.int/public-ci-images/ubuntu24.04-gcc13-gfortran13-openmpi:latest"
 platform = "ubuntu-24.04"
